@@ -1,6 +1,8 @@
 ## Interface: 16001
 ## Title: ExactXP
 ## Notes: Zeigt die EP-Prozente mit 2 Nachkommastellen an.
-## Version: 1.0
+## Version: 1.0.0
+## Author: SJames
+## Category: MyAddons
 
 MyExactXP.lua
